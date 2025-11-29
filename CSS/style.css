@@ -1,0 +1,117 @@
+ :root {
+    --WarnaBg1: #2E3662; 
+    --warnaBg2: #7ea6ff;
+    --WarnaTeks: #ffffff;
+    --WarnaStyle: #d0d5f1;
+    --bg1: #19203a;
+    --bg2: #2b2f73;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+body {
+    background-color: var(--WarnaBg1);
+    color: var(--WarnaTeks);
+    font-family: "kanit";
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 1.4rem 7%;
+    border-bottom: 2px solid #ffffff;
+    align-items: center;
+}
+
+nav .item a {
+    color: white;
+    text-decoration: none;
+    padding: 20px;
+}
+
+nav .item a:hover {
+    color: var(--warnaBg2);
+    transition: 5;
+}
+
+.logo {
+    font-family: "Corinthia";
+}
+
+main {
+    padding: 148px;
+}
+
+
+.Home h2 span {
+    color: var(--warnaBg2);
+    line-height: 50px;
+}
+
+.Home h2{
+    line-height: 50px;
+}
+
+.Home p {
+    max-width: 537px;
+    line-height: 27px;
+}
+
+.tombol {
+  display: inline-block;
+  padding: 12px 22px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.02));
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: 0 6px 20px rgba(126, 166, 255, 0.06), 0 0 30px rgba(126, 166, 255, 0.12);
+  color: var(--WarnaTeks);
+  font-weight: 500;
+ text-align: center;
+ justify-content: space-between;
+  text-decoration: center;
+  
+}
+
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+input, textarea {
+    padding: 10px;
+    border: 1px solid white;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+textarea  {
+    resize: vertical ;
+    min-height: 100px;
+}
+
+
+footer {
+    text-align: center;
+    background: var(--bg1);
+    color: white;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer a {
+    text-decoration: none;
+    color: var(--WarnaStyle);
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
